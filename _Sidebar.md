@@ -1,23 +1,39 @@
-**ArkaOS Wiki**
+## ArkaOS Wiki
 
----
-
-**Basics**
+- [[01-Getting-Started]]
+- [[02-Core-Concepts]]
+- [[03-The-13-Phase-Flow]]
+- [[04-Departments]]
+- [[05-Commands-Reference]]
+- [[06-Cognitive-Layer]]
+- [[07-Intelligence-Loop]]
+- [[08-Multi-Runtime]]
+- [[09-Knowledge-Base]]
+- [[10-Quality-Gate]]
+- [[11-Benchmarks]]
+- [[12-Competitive-Analysis]]
+- [[13-Benefits-ROI]]
+- [[14-Use-Cases]]
+- [[15-Ecosystems]]
+- [[16-Configuration]]
 - [[Home]]
-- [[Getting Started]]
-- [[Installation]]
-- [[Update and Sync]]
 
-**Using ArkaOS**
-- [[Departments]]
-- [[Creating Projects]]
-- [[Ecosystems]]
-- [[CLI Reference]]
+### Departments
 
-**Advanced**
-- [[Cognitive Layer]]
-- [[Configuration]]
-- [[Architecture]]
-
-**Help**
-- [[FAQ]]
+- [[04-Departments-brand]]
+- [[04-Departments-community]]
+- [[04-Departments-content]]
+- [[04-Departments-dev]]
+- [[04-Departments-ecom]]
+- [[04-Departments-finance]]
+- [[04-Departments-kb]]
+- [[04-Departments-landing]]
+- [[04-Departments-leadership]]
+- [[04-Departments-marketing]]
+- [[04-Departments-ops]]
+- [[04-Departments-org]]
+- [[04-Departments-pm]]
+- [[04-Departments-quality]]
+- [[04-Departments-saas]]
+- [[04-Departments-sales]]
+- [[04-Departments-strategy]]
