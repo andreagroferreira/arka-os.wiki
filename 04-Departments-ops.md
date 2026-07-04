@@ -48,4 +48,4 @@ Operations belongs in any conversation about process inefficiency, automation op
 
 ---
 
-Related: [Core Concepts](02-Core-Concepts) · [The 13-Phase Flow](03-The-13-Phase-Flow) · [Quality Gate](10-Quality-Gate)
+Related: [Core Concepts](02-Core-Concepts) · [The Evidence Flow (4 Gates)](03-The-13-Phase-Flow) · [Quality Gate](10-Quality-Gate)
