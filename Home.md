@@ -48,6 +48,7 @@ cross-cutting Quality Gate.
 | [08 · Multi-Runtime](08-Multi-Runtime) | Claude Code, Codex CLI, Gemini CLI, Cursor |
 | [09 · Knowledge Base](09-Knowledge-Base) | Obsidian + vector DB, ingestion, personas |
 | [16 · Configuration](16-Configuration) | Feature flags, kill switches, settings |
+| [17 · Skill Packs](17-Skill-Packs) | The curated core, the plugin marketplace, and the CI-enforced context budget |
 
 ## Evidence
 

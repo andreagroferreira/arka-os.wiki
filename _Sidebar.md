@@ -16,6 +16,7 @@
 - [[14-Use-Cases]]
 - [[15-Ecosystems]]
 - [[16-Configuration]]
+- [[17-Skill-Packs]]
 - [[Home]]
 
 ### Departments
