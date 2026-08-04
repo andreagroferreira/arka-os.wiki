@@ -1,5 +1,6 @@
 ## ArkaOS Wiki
 
+- [[00-Glossary]]
 - [[01-Getting-Started]]
 - [[02-Core-Concepts]]
 - [[03-The-13-Phase-Flow]]
@@ -17,6 +18,9 @@
 - [[15-Ecosystems]]
 - [[16-Configuration]]
 - [[17-Skill-Packs]]
+- [[18-Integrations-and-Tools]]
+- [[19-Token-Economy]]
+- [[20-For-Everyone]]
 - [[Home]]
 
 ### Departments
