@@ -19,7 +19,7 @@ Each department has a **lead** (Tier 1) who orchestrates **specialists**
 | [E-Commerce](04-Departments-ecom) | `/ecom` | Ricardo | 4 | 15 | Store optimization, CRO, pricing, RFM |
 | [Knowledge](04-Departments-kb) | `/kb` | Clara | 4 | 18 | Research, Zettelkasten, persona building, ingestion |
 | [Project Management](04-Departments-pm) | `/pm` | Carolina | 4 | 15 | Scrum, Shape Up, discovery, roadmaps |
-| [Content](04-Departments-content) | `/content` | Rafael | 8 | 20 | Viral hooks, scripts, repurposing, calendars |
+| [Content](04-Departments-content) | `/content` | Rafael | 8 | 21 | Viral hooks, scripts, repurposing, calendars |
 | [Sales](04-Departments-sales) | `/sales` | Miguel | 4 | 14 | Pipeline, SPIN selling, negotiation |
 | [SaaS](04-Departments-saas) | `/saas` | Tiago | 5 | 19 | Idea validation, metrics, PLG, scaffolding |
 | [Organization](04-Departments-org) | `/org` | Sofia | 5 | 13 | Org design, team topologies, matrix structure |
